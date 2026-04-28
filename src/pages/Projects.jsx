@@ -7,7 +7,7 @@ const projects = [
     description:
       'A React-based fitness app to log workouts, track personal records, and visualize progress over time with interactive charts. Features user authentication and a clean mobile-first UI.',
     tags: ['React', 'Node.js', 'MongoDB', 'Chart.js'],
-    github: 'https://github.com/bukihax',
+    github: 'https://github.com/bukihax/React-Exercise-App-',
     demo: null,
     emoji: '🏋️',
   },
@@ -17,17 +17,17 @@ const projects = [
       'A fully responsive website for a fitness business featuring class schedules, trainer profiles, and a booking form. Built for performance and accessibility.',
     tags: ['HTML', 'CSS', 'JavaScript', 'Responsive'],
     github: 'https://github.com/bukihax/buki-worx-studio',
-    demo: null,
+    demo: 'https://bukihax.github.io/buki-worx-studio/',
     emoji: '💪',
   },
   {
-    title: 'Portfolio Website',
+    title: 'PenPath',
     description:
-      'This very site — built with React, Vite, Tailwind CSS, and Framer Motion. Multi-page SPA with smooth animations, responsive design, and a contact form.',
-    tags: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion'],
-    github: 'https://github.com/bukihax/portfolio',
-    demo: null,
-    emoji: '🌐',
+      'A kids\' cursive handwriting learning app — an idea I created and brought to life with the help of a team. Features guided lessons, stroke practice, and a fun progression system to help children build strong cursive skills.',
+    tags: ['React', 'Education', 'Team Project', 'Netlify'],
+    github: 'https://github.com/bukihax',
+    demo: 'https://stellular-crepe-90918d.netlify.app/',
+    emoji: '✏️',
   },
   {
     title: 'Network Security Scanner',
