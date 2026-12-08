@@ -74,7 +74,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="inline-flex items-center gap-2 font-mono text-xs tracking-widest uppercase text-gray-400 glass rounded-full px-4 py-1.5 mb-8"
+          className="inline-flex items-center gap-2 font-mono text-[10px] sm:text-xs tracking-wider sm:tracking-widest uppercase whitespace-nowrap text-gray-400 glass rounded-full px-3 sm:px-4 py-1.5 mb-8"
         >
           <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" aria-hidden="true" />
           Open to work · Security+ certified · UCF ’26
