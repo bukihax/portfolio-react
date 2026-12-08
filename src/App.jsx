@@ -1,26 +1,35 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { MotionConfig } from 'framer-motion'
+import ScrollProgress from './components/ScrollProgress'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
-import Home from './pages/Home'
-import About from './pages/About'
-import Projects from './pages/Projects'
-import Contact from './pages/Contact'
+import Hero from './sections/Hero'
+import About from './sections/About'
+import Experience from './sections/Experience'
+import Featured from './sections/Featured'
+import Projects from './sections/Projects'
+import Skills from './sections/Skills'
+import SiteSecurity from './sections/SiteSecurity'
+import Contact from './sections/Contact'
 
 export default function App() {
   return (
-    <BrowserRouter>
-      <div className="noise min-h-screen flex flex-col">
-        <Navbar />
-        <main className="flex-1">
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/projects" element={<Projects />} />
-            <Route path="/contact" element={<Contact />} />
-          </Routes>
-        </main>
-        <Footer />
-      </div>
-    </BrowserRouter>
+    // reducedMotion="user" turns animations off for visitors who ask their OS for less motion
+    <MotionConfig reducedMotion="user">
+      <a href="#main" className="skip-link">Skip to content</a>
+      <ScrollProgress />
+      <div className="backdrop" aria-hidden="true" />
+      <Navbar />
+      <main id="main" className="relative z-10">
+        <Hero />
+        <About />
+        <Experience />
+        <Featured />
+        <Projects />
+        <Skills />
+        <SiteSecurity />
+        <Contact />
+      </main>
+      <Footer />
+    </MotionConfig>
   )
 }

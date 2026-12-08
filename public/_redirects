@@ -1,1 +1,4 @@
-/*    /index.html   200
+# The site is now a single scrolling page; send old page links to their new sections.
+/about      /#about     301
+/projects   /#work      301
+/contact    /#contact   301

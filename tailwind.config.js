@@ -7,14 +7,14 @@ export default {
         accent: '#e8192c',
         dark: '#0a0a0a',
         surface: '#111111',
-        card: '#1a1a1a',
+        card: '#151515',
       },
+      // System font stacks: no third-party font requests, so visitor IPs are never sent to a font CDN
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        mono: ['JetBrains Mono', 'monospace'],
+        sans: ['ui-sans-serif', 'system-ui', '-apple-system', '"Segoe UI"', 'Roboto', '"Helvetica Neue"', 'Arial', 'sans-serif'],
+        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Consolas', '"Liberation Mono"', 'monospace'],
       },
     },
   },
   plugins: [],
 }
-
